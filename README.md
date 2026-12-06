@@ -13,6 +13,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jung--Lu%20Chen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://tw.linkedin.com/in/jung-lu-chen-5a57a432a)
 [![Location](https://img.shields.io/badge/Taichung%2C%20Taiwan-Remote%20%2F%20On--site-555?style=flat-square&logo=googlemaps&logoColor=white)](#聯絡-contact)
 
+🌐 **個人工作室網站：https://jungluchen.github.io/**
+
 [中文](#中文) · [English](#english) · [服務 Services](#我能帶來的服務-services) · [案例 Cases](#過往案例-selected-cases) · [聯絡 Contact](#聯絡-contact)
 
 </div>
