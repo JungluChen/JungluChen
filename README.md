@@ -38,11 +38,11 @@
 
 ### 過往案例 (Selected Cases)
 
-- **WPG Holdings（新加坡）— Edge AI 與 GenAI Agent**：架構並部署 4 套端到端 Edge AI / 工業物聯網方案（NXP / STM32＋電腦視覺即時監控）；打造生成式 AI agent 與自動化工作流，**減少 75% 人工行政作業**；擔任團隊 AI 專家，主持 2 場 AI 導入工作坊。
-- **Moke Billion（新加坡）— 製造數位化**：設計產線監控系統（有線／無線感測器追蹤溫度與電流、資料管線與儀表板），服務 **30+ 位使用者**；導入電子工單系統，**減少 70% 紙本作業**；負責培訓與文件，作為 IT 與製造部門之間的橋樑。
-- **Longai 總裁辦公室（上海）— Hermes Agent**：為高階主管辦公室打造 AI agent 工作流，將一項原本需要 **444 小時**的作業壓縮到 **52 小時**。
-- **Project Fibula（NUS × STAPLE）— 團隊負責人**：帶領團隊與 AI 新創 STAPLE 合作完成碩士 capstone 專案（fibula.ai）。
-- **Supplyframe（深圳）— 數位孿生**：建立訓練產線的實體與虛擬數位孿生模型；協調開源無人機 PCB 專案的設計與生產。
+- **半導體通路集團（新加坡）— Edge AI 與 GenAI Agent**：架構並部署 4 套端到端 Edge AI / 工業物聯網方案（NXP / STM32＋電腦視覺即時監控）；打造生成式 AI agent 與自動化工作流，**減少 75% 人工行政作業**；擔任團隊 AI 專家，主持 2 場 AI 導入工作坊。
+- **食品設備製造商（新加坡）— 製造數位化**：設計產線監控系統（有線／無線感測器追蹤溫度與電流、資料管線與儀表板），服務 **30+ 位使用者**；導入電子工單系統，**減少 70% 紙本作業**；負責培訓與文件，作為 IT 與製造部門之間的橋樑。
+- **企業總裁辦公室（上海）— 高階主管 AI Agent**：為高階主管辦公室打造 AI agent 工作流，將一項原本需要 **444 小時**的作業壓縮到 **52 小時**。
+- **AI 新創合作專案（NUS capstone）— 團隊負責人**：帶領團隊與一家 AI 新創合作完成碩士 capstone 專案。
+- **電子供應鏈平台（深圳）— 數位孿生**：建立訓練產線的實體與虛擬數位孿生模型；協調開源無人機 PCB 專案的設計與生產。
 - **開源專案**：[Text-to-Layout](https://github.com/JungluChen/Text-to-Layout)（文字轉超導量子電路版圖的開源 EDA 平台）、[Markdown CV Generator](https://markdown-cv-generator.vercel.app/en)（Markdown 產生履歷，附 MCP server 供 AI agent 操作）。
 
 ### 我的優勢 (Why Me)
@@ -80,11 +80,11 @@ My approach is direct: find where your process leaks time and money, then plug i
 
 ### Selected Cases
 
-- **WPG Holdings (Singapore) — Edge AI & GenAI Agents**: Architected and deployed 4 end-to-end Edge AI / IIoT solutions (NXP / STM32 + computer-vision monitoring); built generative AI agents and automated workflows that **cut manual administrative overhead by 75%**; served as the team's AI subject-matter expert and ran 2 AI-integration workshops.
-- **Moke Billion (Singapore) — Manufacturing Digitalization**: Designed a production monitoring system (wired/wireless sensors tracking temperature and current, data pipelines and dashboards) serving **30+ users**; led electronic work-order adoption, **reducing paperwork by 70%**; owned training and documentation as the bridge between IT and manufacturing.
-- **Longai, President's Office (Shanghai) — Hermes Agent**: Built an AI-agent workflow for an executive office that compressed a **444-hour** process down to **52 hours**.
-- **Project Fibula (NUS × STAPLE) — Team Lead**: Led the team on a master's capstone with AI startup STAPLE (fibula.ai).
-- **Supplyframe (Shenzhen) — Digital Twin**: Built physical and virtual digital-twin models of a training production line; coordinated design and production for an open-source drone PCB project.
+- **Semiconductor distribution group (Singapore) — Edge AI & GenAI Agents**: Architected and deployed 4 end-to-end Edge AI / IIoT solutions (NXP / STM32 + computer-vision monitoring); built generative AI agents and automated workflows that **cut manual administrative overhead by 75%**; served as the team's AI subject-matter expert and ran 2 AI-integration workshops.
+- **Food-equipment manufacturer (Singapore) — Manufacturing Digitalization**: Designed a production monitoring system (wired/wireless sensors tracking temperature and current, data pipelines and dashboards) serving **30+ users**; led electronic work-order adoption, **reducing paperwork by 70%**; owned training and documentation as the bridge between IT and manufacturing.
+- **Corporate president's office (Shanghai) — Executive AI Agent**: Built an AI-agent workflow for an executive office that compressed a **444-hour** process down to **52 hours**.
+- **AI startup capstone (NUS) — Team Lead**: Led the team on a master's capstone project with an AI startup.
+- **Electronics supply-chain platform (Shenzhen) — Digital Twin**: Built physical and virtual digital-twin models of a training production line; coordinated design and production for an open-source drone PCB project.
 - **Open Source**: [Text-to-Layout](https://github.com/JungluChen/Text-to-Layout) (open-source EDA platform generating superconducting quantum-circuit layouts from text), [Markdown CV Generator](https://markdown-cv-generator.vercel.app/en) (CVs from Markdown, with an MCP server for AI agents).
 
 ### Why Me
